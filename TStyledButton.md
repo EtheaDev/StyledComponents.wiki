@@ -1,1 +1,1 @@
-Component TStyledButton
+TStyledGraphicButton is a "pure" Graphic Button with Styles (eg. Bootstrap) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.
