@@ -1,1 +1,1 @@
-Component TStyledGraphicButton
+Inherits from TStyledGraphicButton and add support for focus and Tabstop to the button.
