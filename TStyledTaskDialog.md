@@ -1,1 +1,1 @@
-Component TStyledTaskDialog
+TStyledTaskDialog is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delphi you can also use animated images into dialog!
