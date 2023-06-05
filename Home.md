@@ -4,9 +4,9 @@
 
 | Component | Description |
 | - | - |
-| ![OK_BUTTON_GRAPH_128.png](./Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Bootstrap) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.|
-| ![OK_BUTTON_128.png](./Images/OK_BUTTON_128.png) | **TStyledButton** inherits from TStyledGraphicButton and add support for focus and Tabstop to the button.|
-| ![StyledTaskDialog_128.png](./Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delphi you can also use animated images into dialog!|
+| ![OK_BUTTON_GRAPH_128.png](https://github.com/EtheaDev/StyledComponents/blob/main/Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Bootstrap) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.|
+| ![OK_BUTTON_128.png](https://github.com/EtheaDev/StyledComponents/blob/main/Images/OK_BUTTON_128.png) | **TStyledButton** inherits from TStyledGraphicButton and add support for focus and Tabstop to the button.|
+| ![StyledTaskDialog_128.png](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delphi you can also use animated images into dialog!|
 
 ---
 
@@ -32,11 +32,11 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 
 *In this picture, the Component Editor to select "Boostrap" styles: Style Appearance are Normal and Outline*
 
-![StyledButtonComponentEditor.jpg](./Images/StyledButtonComponentEditor.jpg)
+![StyledButtonComponentEditor.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonComponentEditor.jpg)
 
 *In this picture, the Component Editor to select "AngularUI" styles: Style Appearance are Flat, Raised, Basic, Stroked*
 
-![StyledButtonComponentEditorAngular.jpg](./Images/StyledButtonComponentEditorAngular.jpg)
+![StyledButtonComponentEditorAngular.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonComponentEditorAngular.jpg)
 
 **Look at the Demo Folder:**
 
@@ -44,11 +44,11 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 
 A simple demo to show the use of Buttons in many different ways...
 
-![StyledButtonDemoBootstrap.jpg](./Images/StyledButtonDemoBootstrap.jpg)
+![StyledButtonDemoBootstrap.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonDemoBootstrap.jpg)
 
 In the demo you can test many different ways to obtain Styled Button, Icon, FAB...
 
-![StyledButtonDemoAngular.jpg](./Images/StyledButtonDemoAngular.jpg)
+![StyledButtonDemoAngular.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonDemoAngular.jpg)
 
 ---
 
@@ -68,41 +68,41 @@ The main form is useful to test every format / buttons and type of dialogs.
 
 *Confirmation Dialog with custom font and English buttons*
 
-![ConfirmationDialog.jpg](./Images/ConfirmationDialog.jpg)
+![ConfirmationDialog.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/ConfirmationDialog.jpg)
 
 *Warning Dialog with italians Buttons*
 
 A simple way to activate button captions is to change StyledComponents.inc file and activate {$Define ItaMessages}
 
-![StyledButtonDemo.jpg](./Images/WarningDialog.jpg)
+![StyledButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/WarningDialog.jpg)
 
 *Error Dialog*
 
-![StyledButtonDemo.jpg](./Images/ErrorDialog.jpg)
+![StyledButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/ErrorDialog.jpg)
 
 *Custom Dialog*
 
-![StyledButtonDemo.jpg](./Images/CustomDialog.jpg)
+![StyledButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/CustomDialog.jpg)
 
 *Shield Dialog with footer*
 
-![ShieldButtonDemo.jpg](./Images/ShieldDialog.jpg)
+![ShieldButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/ShieldDialog.jpg)
 
 ## Description of AnimatedStyledTaskDialog ##
 
 If you have Skia4Delphi, you can also try the AnimatedTaskDialogDemo, with nice animations:
 
-![AnimatedStyledDialog.gif](./Images/AnimatedStyledDialog.gif)
+![AnimatedStyledDialog.gif](https://github.com/EtheaDev/StyledComponents/blob/main/Images/AnimatedStyledDialog.gif)
 
 **Demos\Delphi10_4+\StyledButtonInControlList**
 
 A simple demo to show how to use StyledGraphicButton into a ControlList (only for D10.4+)
 
-![StyledButtonInControlListDemo.jpg](./Images/StyledButtonInControlListDemo.jpg)
+![StyledButtonInControlListDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonInControlListDemo.jpg)
 
 ### Available from Delphi XE6 to Delphi 11 (32bit and 64bit platforms)
 
-![Delphi 11 Alexandria Support](./Images/SupportingDelphi.jpg)
+![Delphi 11 Alexandria Support](https://github.com/EtheaDev/StyledComponents/blob/main/Images/SupportingDelphi.jpg)
 
 Related links: [embarcadero.com](https://www.embarcadero.com) - [learndelphi.org](https://learndelphi.org)
 
