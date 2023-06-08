@@ -171,4 +171,10 @@ StyledDialog:
 01 Nov 2022: version 0.9.0 (VCL)
 - First "beta" version
 
+## License
+
+Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0), (the "License")
+
+### THANKS TO
+
 Thanks to Paulo Alvis "PraButtonStyle component" for the inspiration of my StyledButton.
