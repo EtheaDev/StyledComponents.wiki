@@ -6,8 +6,6 @@ The Button Styles defined are not affected by VCLStyles and are also visibile on
 
 using only three elements you can setup your Button in a very simple way:
 
-
-
 **Component editor for TStyledGraphicButton and StyledButton:**
 
 To simplify use of the Styled Buttons, there is a useful "Component Editor" to select three values that defines Button Style:
@@ -52,3 +50,8 @@ In the demo you can test many different ways to obtain Styled Button, Icon, FAB.
 
 ![StyledButtonDemoAngular.jpg](./Images/StyledButtonDemoAngular.jpg)
 
+**Demos\Delphi10_4+\StyledButtonInControlList**
+
+A simple demo to show how to use StyledGraphicButton into a ControlList (only for D10.4+)
+
+![StyledButtonInControlListDemo.jpg](./Images/StyledButtonInControlListDemo.jpg)
