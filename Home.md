@@ -1,42 +1,63 @@
 ﻿## Welcome to the StyledComponents guide (VCL)
 
-### Actual official version: 1.1.0
+### Actual official version: 2.0.0
 
 | Component | Description |
 | - | - |
-| ![OK_BUTTON_GRAPH_128.png](https://github.com/EtheaDev/StyledComponents/blob/main/Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Bootstrap) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.|
-| ![OK_BUTTON_128.png](https://github.com/EtheaDev/StyledComponents/blob/main/Images/OK_BUTTON_128.png) | **TStyledButton** inherits from TStyledGraphicButton and add support for focus and Tabstop to the button.|
-| ![StyledTaskDialog_128.png](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delphi you can also use animated images into dialog!|
+| ![OK_BUTTON_GRAPH_128.png](../Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.|
+| ![OK_BUTTON_128.png](../Images/OK_BUTTON_128.png) | **TStyledButton** inherits from TStyledGraphicButton and add support for focus and TabStop to the button.|
+| ![TOOL_BAR_128.png](../Images/TOOL_BAR_128.png) | **TStyledToolbar** is a Toolbar that uses StyledToolButton, with full customizable of every button style and full control over the size of the buttons, also when Captions are visible.|
+| ![StyledTaskDialog_128.png](../Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delpghi you can show animated dialogs!|
 
 ---
 
-## Installation of Packages ##
+## Installation of Packages for Delphi (from XE6 to 11) ##
 
-Open the package group Vcl.StyledComponents.groupproj from the correct folder of your Delphi version (eg. \StyledComponents\Packages\D11), then build the run-time package: StyledComponentsDXX and install the design-time package: dclStyledComponentsDXX.
+Open the package group Vcl.StyledComponents.groupproj from the correct folder of your Delphi version (eg. \StyledComponents\Packages\D11), then build the run-time package: StyledComponentsDXX and install the design-time package: dclStyledComponentsDXX. Add the "StyledComponents\source" path to use the components in your application.
+
+*if you need package for other Delphi version not included (newer than XE6) please add a new [Issue](https://github.com/EtheaDev/StyledComponents/issues)*
 
 ## Description of Styled Buttons ##
 
-**TStyledGraphicButton**, **TStyledButton** and **TStyledTaskDialog** are designed to expand Button functionalities.
+**TStyledGraphicButton**, **TStyledButton** are designed to expand Button UI styles to break the limits of classic TButton and TBitBtn provided in Delphi.
 
-The Button Styles defined are not affected by VCLStyles and are also visibile on a "non styled" Windows application, so you can have more than a single Button styled also using VCLStyles.
+The Button Styles defined are not affected by VCLStyles and are also visibile on a "non styled" Windows application, so you can have more than a single Button styled also using VCLStyles. You can build rectangular or rounded or ellipsis/circle button as you prefer.
+
+using only three elements you can setup your Button in a very simple way:
+
+
 
 **Component editor for TStyledGraphicButton and StyledButton:**
 
 To simplify use of the Styled Buttons, there is a useful "Component Editor" to select three values that defines Button Style:
 
-- **StyleFamily** (the pages "Classic", "Bootstrap", "Angular-Light" and "Angular-Dark")
+- **StyleFamily**: the main attribute for Styled Button
+- **StyleClass**: a collection of predefined button style
+- **Style Appearance**: eg.Normal or Outline
 
-- **StyleClass** (the buttons)
+***List of available StyleFamily***
+- **Classic**: a collection of Styles similar to [VCLStyled TButton](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Tutorial:_Using_TControl.StyleElements_in_VCL_Applications)
+- **Bootstrap**: a collection of Styles similar to [Bootstrap buttons](https://getbootstrap.com/docs/4.0/components/buttons/)
+- **Angular-Light**: a collection of styles similar to [Angular buttons](https://material.angular.io/components/button/overview)
+- **Angular-Dark**: a collection of styles similar to [Angular buttons](https://material.angular.io/components/button/overview)
+- **Basic-Color**: a collection of styles based to Delphi "normal" and "System" [Color collection](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Color_Constants)
+- **SVG-Color**: a collection of styles based to Delphi "AlphaColors" [Color collection](https://johndecember.com/html/spec/colorsvghex.html)
 
-- **Style Appearance** (eg.Normal or Outline).
+*In this picture the Component Editor to select "Boostrap" styles: Style Appearance are Normal and Outline*
 
-*In this picture, the Component Editor to select "Boostrap" styles: Style Appearance are Normal and Outline*
-
-![StyledButtonComponentEditor.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonComponentEditor.jpg)
+![StyledButtonComponentEditorBootstrap.jpg](./Images/StyledButtonComponentEditorBootstrap.jpg)
 
 *In this picture, the Component Editor to select "AngularUI" styles: Style Appearance are Flat, Raised, Basic, Stroked*
 
-![StyledButtonComponentEditorAngular.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonComponentEditorAngular.jpg)
+![StyledButtonComponentEditorAngular.jpg](./Images/StyledButtonComponentEditorAngular.jpg)
+
+*In this picture, the Component Editor to select "Classic" styles: Style Appearance are Normal and Outline*
+
+![StyledButtonComponentEditor.jpg](../Images/StyledButtonComponentEditor.jpg)
+
+*In this picture, the Component Editor to select "SVG-Color" styles: Style Appearance are Normal and Outline*
+
+![StyledButtonComponentEditorSVG.jpg](../Images/StyledButtonComponentEditorSVG.jpg)
 
 **Look at the Demo Folder:**
 
@@ -44,91 +65,11 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 
 A simple demo to show the use of Buttons in many different ways...
 
-![StyledButtonDemoBootstrap.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonDemoBootstrap.jpg)
+![StyledButtonDemoBootstrap.jpg](../Images/StyledButtonDemoBootstrap.jpg)
 
 In the demo you can test many different ways to obtain Styled Button, Icon, FAB...
 
-![StyledButtonDemoAngular.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonDemoAngular.jpg)
-
----
-
-
-**Demos\Delphi10_4+\StyledButtonInControlList**
-
-A simple demo to show how to use StyledGraphicButton into a ControlList (only for D10.4+)
-
-![StyledButtonInControlListDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/StyledButtonInControlListDemo.jpg)
-
-### Available from Delphi XE6 to Delphi 11 (32bit and 64bit platforms)
-
-![Delphi 11 Alexandria Support](https://github.com/EtheaDev/StyledComponents/blob/main/Images/SupportingDelphi.jpg)
-
-Related links: [embarcadero.com](https://www.embarcadero.com) - [learndelphi.org](https://learndelphi.org)
-
-### RELEASE NOTES
-
-23 Nov 2023: version 1.1.0
-- Fixed AnimatedStyledDialog Demo
-- Added gif to show AnimatedStyledDialog Demo
-
-17 Nov 2022: version 1.0.0
-- First official version
-StyledButton:
-- Removed FontName from Specific Style
-- Added PopUpMenu
-- Automatic Style changing ModalResult
-- Fixed Button Border size changing DPI of screen
-- Fixed Outlined Appearance of "Classic" buttons
-- Demo updated to show Buttons with ModalResult
-StyledDialog:
-- Fixed width of Dialog changing DPI of screen
-- Styles of buttons selectable by "Family"
-- Fixed tabstop and focus of buttons
-
-15 Nov 2022: version 0.9.9
-StyledButton:
-- Added Angular-Light and Angular-Dark Families
-- Radius renamed to StyleRadius
-- BorderType renamed to StyleDrawType
-- Fixed MouseDown for GraphicButton
-- Added CreateAndPosStyledButton global function
-- Added AssignAttributes method
-- Changed "Down" to "Pressed"
-- Changed "Focused" to "Selected"
-- Fixed ClickEffect
-- Updated Demo
-- Updated Component Editor to include Angular Families
-StyledDialog:
-- Added example of AnimatedTaskDialog using Skia4Delphi
-- TStyledTaskDialogForm is the base Form class for any StyledDialog
-- Added example of Lottie animations in Animations folder
-- Added resources of Animation built with Resource Compiler
-- Added Delphi 10.1, 10.2, 10.3 Packages
-
-10 Nov 2022: version 0.9.8
-StyledButton:
-- Added DisabledImages, DisabledImageName, DisabledImageIndex, PressedImageIndex, PressedImageName, HotImageIndex, HotImageName, SelectedImageIndex, SelectedImageName.
-- Used GDI+ for rendering of buttons
-- Added Circle and Square Buttons styles
-StyledDialog:
-- Added Footer area and Text
-- Added full support for component TStyledTaskDialog (eg.shield icon)
-- Fixed Focused and DefaulButton
-- Updated test demo
-
-07 Nov 2022: version 0.9.5 (VCL)
-- Added Styled Button properties: StyleFamily, StyleClass and StyleAppearance
-- Added "Classic Family" with Styles similar to VCL Styles
-- Updated "Bootstrap Family"
-- Added Component Editor for Styled Button
-- Fixed Dialog Form: focused buttons, all dialog buttons available
-- Fixed Styled Button
-
-03 Nov 2022: version 0.9.1 (VCL)
-- Added TStyledGraphicButton
-
-01 Nov 2022: version 0.9.0 (VCL)
-- First "beta" version
+![StyledButtonDemoAngular.jpg](../Images/StyledButtonDemoAngular.jpg)
 
 ## License
 
