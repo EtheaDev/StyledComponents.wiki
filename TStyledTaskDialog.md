@@ -16,28 +16,28 @@ The main form is useful to test every format / buttons and type of dialogs.
 
 *Confirmation Dialog with custom font and English buttons*
 
-![ConfirmationDialog.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/ConfirmationDialog.jpg)
+![ConfirmationDialog.jpg](./Images/ConfirmationDialog.jpg)
 
 *Warning Dialog with italians Buttons*
 
 A simple way to activate button captions is to change StyledComponents.inc file and activate {$Define ItaMessages}
 
-![StyledButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/WarningDialog.jpg)
+![StyledButtonDemo.jpg](./Images/WarningDialog.jpg)
 
 *Error Dialog*
 
-![StyledButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/ErrorDialog.jpg)
+![StyledButtonDemo.jpg](./Images/ErrorDialog.jpg)
 
 *Custom Dialog*
 
-![StyledButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/CustomDialog.jpg)
+![StyledButtonDemo.jpg](./Images/CustomDialog.jpg)
 
 *Shield Dialog with footer*
 
-![ShieldButtonDemo.jpg](https://github.com/EtheaDev/StyledComponents/blob/main/Images/ShieldDialog.jpg)
+![ShieldButtonDemo.jpg](./Images/ShieldDialog.jpg)
 
 ## Description of AnimatedStyledTaskDialog ##
 
 If you have Skia4Delphi, you can also try the AnimatedTaskDialogDemo, with nice animations:
 
-![AnimatedStyledDialog.gif](https://github.com/EtheaDev/StyledComponents/blob/main/Images/AnimatedStyledDialog.gif)
+![AnimatedStyledDialog.gif](./Images/AnimatedStyledDialog.gif)
