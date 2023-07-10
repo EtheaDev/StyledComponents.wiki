@@ -4,10 +4,10 @@
 
 | Component | Description |
 | - | - |
-| ![OK_BUTTON_GRAPH_128.png](../Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.|
-| ![OK_BUTTON_128.png](../Images/OK_BUTTON_128.png) | **TStyledButton** inherits from TStyledGraphicButton and add support for focus and TabStop to the button.|
-| ![TOOL_BAR_128.png](../Images/TOOL_BAR_128.png) | **TStyledToolbar** is a Toolbar that uses StyledToolButton, with full customizable of every button style and full control over the size of the buttons, also when Captions are visible.|
-| ![StyledTaskDialog_128.png](../Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delpghi you can show animated dialogs!|
+| ![OK_BUTTON_GRAPH_128.png](./Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Hot, Focused, Down and Disabled. You can use it also into a TVirtualList component.|
+| ![OK_BUTTON_128.png](./Images/OK_BUTTON_128.png) | **TStyledButton** inherits from TStyledGraphicButton and add support for focus and TabStop to the button.|
+| ![TOOL_BAR_128.png](./Images/TOOL_BAR_128.png) | **TStyledToolbar** is a Toolbar that uses StyledToolButton, with full customizable of every button style and full control over the size of the buttons, also when Captions are visible.|
+| ![StyledTaskDialog_128.png](./Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delpghi you can show animated dialogs!|
 
 ---
 
@@ -53,11 +53,11 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 
 *In this picture, the Component Editor to select "Classic" styles: Style Appearance are Normal and Outline*
 
-![StyledButtonComponentEditor.jpg](../Images/StyledButtonComponentEditor.jpg)
+![StyledButtonComponentEditor.jpg](./Images/StyledButtonComponentEditor.jpg)
 
 *In this picture, the Component Editor to select "SVG-Color" styles: Style Appearance are Normal and Outline*
 
-![StyledButtonComponentEditorSVG.jpg](../Images/StyledButtonComponentEditorSVG.jpg)
+![StyledButtonComponentEditorSVG.jpg](./Images/StyledButtonComponentEditorSVG.jpg)
 
 **Look at the Demo Folder:**
 
@@ -65,11 +65,11 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 
 A simple demo to show the use of Buttons in many different ways...
 
-![StyledButtonDemoBootstrap.jpg](../Images/StyledButtonDemoBootstrap.jpg)
+![StyledButtonDemoBootstrap.jpg](./Images/StyledButtonDemoBootstrap.jpg)
 
 In the demo you can test many different ways to obtain Styled Button, Icon, FAB...
 
-![StyledButtonDemoAngular.jpg](../Images/StyledButtonDemoAngular.jpg)
+![StyledButtonDemoAngular.jpg](./Images/StyledButtonDemoAngular.jpg)
 
 ## License
 
