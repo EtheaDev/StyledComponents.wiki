@@ -55,3 +55,5 @@ In the demo you can test many different ways to obtain Styled Button, Icon, FAB.
 A simple demo to show how to use StyledGraphicButton into a ControlList (only for D10.4+)
 
 ![StyledButtonInControlListDemo.jpg](./Images/StyledButtonInControlListDemo.jpg)
+
+Return to [Home...](Home)
