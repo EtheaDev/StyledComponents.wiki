@@ -27,6 +27,4 @@ Open the package group Vcl.StyledComponents.groupproj from the correct folder of
 
 Licensed under the [Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0), (the "License")
 
-### THANKS TO
-
 Thanks to Paulo Alvis "PraButtonStyle component" for the inspiration of my StyledButton.
