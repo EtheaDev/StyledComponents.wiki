@@ -1,4 +1,4 @@
-## Description of Styled Buttons ##
+## Description of Styled Buttons (TStyledGraphicButton and TStyledButton) ##
 
 **TStyledGraphicButton**, **TStyledButton** are designed to expand Button UI styles to break the limits of classic TButton and TBitBtn provided in Delphi.
 
