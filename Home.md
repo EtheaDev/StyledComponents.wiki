@@ -21,7 +21,7 @@ Open the package group Vcl.StyledComponents.groupproj from the correct folder of
 
 - [TStyledButton](TStyledButton)
 - [TStyledToolbar](TStyledToolbar)
-- [TStyledTaskBar](TStyledTaskBar)
+- [TStyledTaskDialog](TStyledTaskDialog)
 
 ## License
 
