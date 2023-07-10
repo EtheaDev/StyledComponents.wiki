@@ -1,1 +1,0 @@
-TStyledButton inherits from TStyledGraphicButton and add support for focus and Tabstop to the button.
