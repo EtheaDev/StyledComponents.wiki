@@ -17,11 +17,11 @@ Open the package group Vcl.StyledComponents.groupproj from the correct folder of
 
 *if you need package for other Delphi version not included (newer than XE6) please add a new [Issue](https://github.com/EtheaDev/StyledComponents/issues)*
 
-## Description of Styled Buttons ##
+## Components ##
 
-**TStyledGraphicButton**, **TStyledButton** are designed to expand Button UI styles to break the limits of classic TButton and TBitBtn provided in Delphi.
-
-[Read more...](TStyledButton)
+- [TStyledButton](TStyledButton)
+- [TStyledToolbar](TStyledToolbar)
+- [TStyledTaskBar](TStyledTaskBar)
 
 ## License
 
