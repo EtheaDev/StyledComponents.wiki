@@ -24,8 +24,7 @@ Remember to add the **"{Folder}\StyledComponents\source"** path to use the compo
 
 ## Components ##
 
-- [TStyledGraphicButton](TStyledGraphicButton)
-- [TStyledButton](TStyledButton)
+- [TStyledGraphicButton and TStyledButton](TStyledButton)
 - [TStyledToolbar](TStyledToolbar)
 - [TStyledDbNavigator](TStyledDbNavigator)
 - [TStyledTaskDialog](TStyledTaskDialog)
