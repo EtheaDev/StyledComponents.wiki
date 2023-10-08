@@ -1,6 +1,6 @@
 ## Description of Styled Buttons (TStyledGraphicButton and TStyledButton) ##
 
-**TStyledGraphicButton**, **TStyledButton** are designed to expand Button UI styles to break the limits of classic TButton and TBitBtn provided in Delphi.
+**TStyledGraphicButton**, **TStyledButton** are designed to expand Button UI styles to break the limits of classic TButton, TBitBtn and TSpeedButton provided in Delphi.
 
 The Button Styles defined are not affected by VCLStyles and are also visibile on a "non styled" Windows application, so you can have more than a single Button styled also using VCLStyles. You can build rectangular or rounded or ellipsis/circle button as you prefer.
 
@@ -8,11 +8,11 @@ using only three elements you can setup your Button in a very simple way:
 
 **Component editor for TStyledGraphicButton and StyledButton:**
 
-To simplify use of the Styled Buttons, there is a useful "Component Editor" to select three values that defines Button Style:
-
 - **StyleFamily**: the main attribute for Styled Button
 - **StyleClass**: a collection of predefined button style
 - **Style Appearance**: eg.Normal or Outline
+
+To simplify use of the Styled Buttons, there is a useful "Component Editor" to select three values that defines Button Style:
 
 ***List of available StyleFamily***
 - **Classic**: a collection of Styles similar to [VCLStyled TButton](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Tutorial:_Using_TControl.StyleElements_in_VCL_Applications)
