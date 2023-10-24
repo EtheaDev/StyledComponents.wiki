@@ -1,6 +1,6 @@
 Welcome to the StyledComponents guide: Delphi VCL Buttons and Toolbar with Custom Graphic Styles, and an advanced, full-customizable TaskDialog, also with animations!
 
-### Actual official version: 3.0.0
+### Actual official version: 3.1.0
 
 | Component | Description |
 | - | - |
