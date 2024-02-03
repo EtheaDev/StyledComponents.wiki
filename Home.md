@@ -47,7 +47,7 @@ _Before 3.2 version_
 
 StyleDrawType<br>`btRounded (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btEllipse`|
 | :-- | :-- | :-- |
-|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
+|![RoundRect](./Images/Examples/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
 
 _From 3.2 version_
 
