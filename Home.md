@@ -37,6 +37,32 @@ Remember to add the **"{Folder}\StyledComponents\source"** path to use the compo
 - **Basic-Color**: a collection of styles based to Delphi "normal" and "System" [Color collection](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Color_Constants)
 - **SVG-Color**: a collection of styles based to Delphi "AlphaColors" [Color collection](https://johndecember.com/html/spec/colorsvghex.html)
 
+***New Rounded Button Style***
+
+NOTICE: from Version 3.2 the new **StyleDrawType: btRoundRect** (the new default) has been added.
+
+The "old default" btRounded is now used to show "full-rounded" button (as in new Chrome Refresh 2023 UI), but is not the default.
+
+_Before 3.2 version_
+
+StyleDrawType<br>`btRounded (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btEllipse`|
+| :-- | :-- | :-- |
+|![RoundRect](./Images/Examples/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
+
+_From 3.2 version_
+
+StyleDrawType<br>`btRoundRect (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btRounded`|StyleDrawType<br>`btEllipse`|
+| :-- | :-- | :-- | :-- |
+|![RoundRect](./Images/Examples/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Examples/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
+
+_Be careful with your existing dfm and code files: if you have stored StyleDrawType = btRounded you must change it with btRoundRect, or remove it, because is the default value._
+
+---
+
+_In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL-Styled" Style Demo_
+
+![RoundedButtons.jpg](./Images/RoundedButtons.jpg)
+
 ---
 
 ## Examples ##
