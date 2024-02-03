@@ -1,6 +1,7 @@
 ﻿# Styled Buttons Examples
 
-Explore a variety of buttons with diverse styles and types showcased on this page, utilizing the StyledComponents library.
+Explore a variety of buttons with different styles and types showcased on this page, using attributes:
+*StyleFamily*, *StyleClass*, *StyleAppearance*, *StyleDrawTipe*.
 
 ## `StyleFamily="Classic"`
 
