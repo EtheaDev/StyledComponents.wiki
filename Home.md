@@ -47,13 +47,13 @@ _Before 3.2 version_
 
 StyleDrawType<br>`btRounded (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btEllipse`|
 | :-- | :-- | :-- |
-|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
+|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
 
 _From 3.2 version_
 
 StyleDrawType<br>`btRoundRect (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btRounded`|StyleDrawType<br>`btEllipse`|
 | :-- | :-- | :-- | :-- |
-|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
+|![RoundRect](./Images/Examples/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Examples/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
 
 _Be careful with your existing dfm and code files: if you have stored StyleDrawType = btRounded you must change it with btRoundRect, or remove it, because is the default value._
 
