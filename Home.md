@@ -76,7 +76,7 @@ Add those units in uses of dpr:
   Vcl.StyledDbNavigator,
   Vcl.StyledToolbar,
 ```
-Add this line in After Application.Initialize in dpr code:
+Add those lines in After Application.Initialize in dpr code:
 ```Pascal
   TStyledButton.RegisterDefaultRenderingStyle(btRounded);
   TStyledDbNavigator.RegisterDefaultRenderingStyle(btRounded);
