@@ -65,6 +65,30 @@ _In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL
 
 ---
 
+***Control the default rendering styles for any Styled Buttons, Toolbars and Dbnavigator***
+
+It's possible to redefine at global application level the default Drawing styles for any Components, adding some line in your project file. For Example:
+
+Add those units in uses of dpr:
+```Pascal
+  Vcl.StyledButton,
+  Vcl.ButtonStylesAttributes,
+  Vcl.StyledDbNavigator,
+  Vcl.StyledToolbar,
+```
+Add this line in After Application.Initialize in dpr code:
+```Pascal
+  TStyledButton.RegisterDefaultRenderingStyle(btRounded);
+  TStyledDbNavigator.RegisterDefaultRenderingStyle(btRounded);
+  TStyledToolbar.RegisterDefaultRenderingStyle(btRect);
+```
+You can also use a Family/Class/Appearance of any type, for example:
+
+```Pascal
+TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_primary, BOOTSTRAP_NORMAL);
+```
+---
+
 ## Examples ##
 - [Style Button Examples](StyledButton-Examples)
 - [Styled Toolbar Examples](StyledToolbar-Examples)
