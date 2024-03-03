@@ -1,33 +1,68 @@
-Welcome to the StyledComponents guide: Delphi VCL Buttons and Toolbar with Custom Graphic Styles, and an advanced, full-customizable TaskDialog, also with animations!
+### Actual official version: 3.3.0
 
-### Actual official version: 3.2.1
-
+## List of available Components:
 | Component | Description |
 | - | - |
 | ![OK_BUTTON_GRAPH_128.png](./Images/OK_GRAPH_BUTTON_128.png) | **TStyledGraphicButton** is a "pure" Graphic Button with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Pressed, Selected, Hot and Disabled. You can use it also into a TVirtualList component.|
-| ![OK_BUTTON_128.png](./Images/OK_BUTTON_128.png) | **TStyledButton** is classic "button control" with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Pressed, Selected, Hot and Disabled, plus Focus and TabStop support. You can easily replace all of your TButton and TBitBtn components.|
+| ![OK_BUTTON_128.png](./Images/OK_BUTTON_128.png) | **TStyledButton** is classic "button control" with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Pressed, Selected, Hot and Disabled, plus Focus and TabStop support. You can easily replace all of your TButton components.|
 | ![TOOL_BAR_128.png](./Images/TOOL_BAR_128.png) | **TStyledToolbar** is a Toolbar that uses StyledToolButton, with full customizable of every button style and full control over the size of the buttons, also when Captions are visible. The width and height of the StyledToolButtons inside, do not depends on Caption size, as in classic TToolBar.|
 | ![StyledDbNavigator_128.png](./Images/StyledDbNavigator_128.png) | **TStyledDbNavigator** is a special "DbNavigator" component, with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color), plus Button captions and better "move" icons in vertical mode. |
 | ![StyledTaskDialog_128.png](./Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component (to replace MessageDlg and TaskDlg) with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delpghi you can show animated dialogs!|
-
 ---
+For "backward compatibily", you can also use those components.
 
-## Installation of Packages for Delphi (from XE6 to Delphi 12) ##
+| Component | Description |
+| - | - |
+| ![OK_SPEEDBUTTON_128.png](./Images/OK_SPEEDBUTTON_128.png) | **TStyledSpeedButton** derives from TStyledGraphicButton, and introduce _Layout_, _Margin_ and _Spacing_ properties, to control Drawing (Icon and Caption) as a standard TSpeedButton. You can also use Glyph and NumGlyphs.|
+| ![OK_BITBTN_128.png](./Images/OK_BITBTN_128.png) | **TStyledBitBtn** derives from TStyledButton, and introduce _Layout_, _Margin_ and _Spacing_ properties, to control Drawing (Icon and Caption) as a standard TBitBtn. You can also use Glyph and NumGlyphs.|
+
+Those components uses some properties to Draw Icon and Caption in a different way:
+- A _Glyph_ and _NumGlyphs_ for the Icon of the button (not reccomended, because doesn't scale)
+- The position of the caption, using _ButtonLayout_ instead and _Margin_ (instead of _ImageAlignment_ and _ImageMargins_)
+- The space between the Icon and the Caption, defined by _spacing_.
+---
+## New _TStyledAnimatedButton_ Component (beta):
+| Component | Description |
+| - | - |
+| ![OK_ANIMATED_BUTTON_128.png](./Images/OK_ANIMATED_BUTTON_128.png) | **TStyledAnimatedButton** is Styled Button with with "animated icon" using a Skia TSkAnimatedImage component inside. You can select the events that starts the animation, like: _AnimateOnMouseOver_, _AnimateOnClick_, _AnimateAlways_, _AnimateOnFocus_. |
+---
+## Installation ##
+
+### Installation of Packages for Delphi/VCL (from XE6 to Delphi 12) ###
 
 Open the package group **Vcl.StyledComponents.groupproj** from the correct folder of your Delphi version (eg. \StyledComponents\Packages\D12).
 
-Then build the run-time package: **StyledComponentsDXX** and install the design-time package: **dclStyledComponentsDXX**.
+Then build the run-time package: **StyledComponentsXXX** and install the design-time package: **dclStyledComponentsXXX**.
 
 Remember to add the **"{Folder}\StyledComponents\source"** path to use the components in your application or the library path **"{Folder}\StyledComponents\Lib\DXX\WinXX\Release"**
 
+### Installation of Animated Components for Delphi/VCL (from XE7 to Delphi 12) ###
+
+If you want to use also the Animated Components, you need Skia4Delphi previously installed in your IDE (In Delphi 12 it's already installed).
+
+Open the package group **Vcl.StyledAnimatedComponents.groupproj** from the correct folder of your Delphi version (eg. \StyledComponents\Packages\D12).
+
+Then build the run-time package: **StyledAnimatedComponentsXXX** and install the design-time package: **dclStyledAnimatedComponentsXXX**.
+
 *if you need package for other Delphi version not included (newer than XE6) please add a new [Issue](https://github.com/EtheaDev/StyledComponents/issues)*
 
-## Components ##
+## Description of Styled Buttons ##
 
-- [TStyledGraphicButton and TStyledButton](TStyledButton)
-- [TStyledToolbar](TStyledToolbar)
-- [TStyledDbNavigator](TStyledDbNavigator)
-- [TStyledTaskDialog](TStyledTaskDialog)
+**TStyledGraphicButton**, **TStyledButton**, **TStyledBitBtn** and **TStyledSpeedButton** are designed to expand Button UI styles to break the limits of classic VCL Button components.
+
+The Button Styles defined are not affected by VCLStyles and are also visibile on a "non styled" Windows application, so you can have more than a single Button styled also using VCLStyles.
+
+You can build Rectangular, Rounded or RoundRect or Ellipsis/Circle button as you prefer.
+
+using only three elements you can setup your Button in a very simple way:
+
+- **StyleFamily**: the main attribute for Styled Button
+- **StyleClass**: a collection of predefined button style
+- **Style Appearance**: eg.Normal or Outline
+
+**Component editor for TStyledGraphicButton and StyledButton:**
+
+To simplify use of the Styled Buttons, there is a useful "Component Editor" to select three values that defines Button Style:
 
 ***List of available StyleFamily***
 - **Classic**: a collection of Styles similar to [VCLStyled TButton](https://docwiki.embarcadero.com/RADStudio/Athens/en/Tutorial:_Using_TControl.StyleElements_in_VCL_Applications)
@@ -47,25 +82,21 @@ _Before 3.2 version_
 
 StyleDrawType<br>`btRounded (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btEllipse`|
 | :-- | :-- | :-- |
-|![RoundRect](./Images/Examples/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
+|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
 
 _From 3.2 version_
 
 StyleDrawType<br>`btRoundRect (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btRounded`|StyleDrawType<br>`btEllipse`|
 | :-- | :-- | :-- | :-- |
-|![RoundRect](./Images/Examples/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Examples/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Examples/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Examples/Classic_Normal_Windows_btEllipse.png)|
+|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
 
 _Be careful with your existing dfm and code files: if you have stored StyleDrawType = btRounded you must change it with btRoundRect, or remove it, because is the default value._
-
----
 
 _In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL-Styled" Style Demo_
 
 ![RoundedButtons.jpg](./Images/RoundedButtons.jpg)
-
 ---
-
-***Control the default rendering styles for any Styled Buttons, Toolbars and Dbnavigator***
+***Control the default rendering styles for any Styled Buttons, Toolbars and DbNavigator***
 
 It's possible to redefine at global application level the default Drawing styles for any Components, adding some line in your project file. For Example:
 
@@ -76,7 +107,7 @@ Add those units in uses of dpr:
   Vcl.StyledDbNavigator,
   Vcl.StyledToolbar,
 ```
-Add those lines in After Application.Initialize in dpr code:
+Add those lines after Application.Initialize in dpr code:
 ```Pascal
   TStyledButton.RegisterDefaultRenderingStyle(btRounded);
   TStyledDbNavigator.RegisterDefaultRenderingStyle(btRounded);
@@ -87,13 +118,12 @@ You can also use a Family/Class/Appearance of any type, for example:
 ```Pascal
 TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_primary, BOOTSTRAP_NORMAL);
 ```
----
-
 ## Examples ##
 - [Style Button Examples](StyledButton-Examples)
 - [Styled Toolbar Examples](StyledToolbar-Examples)
 - [Styled DbNavigator Examples](StyledDbNavigator-Examples)
 - [Styled TaskDialog Examples](StyledTaskDialog-Examples)
+- [Styled Animated Buttons Examples](StyledAnimatedButtons-Examples)
 
 ## License
 
