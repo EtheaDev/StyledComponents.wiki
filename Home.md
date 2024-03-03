@@ -1,4 +1,4 @@
-### Actual official version: 3.3.0
+### Actual official version: 3.3.1
 
 ## List of available Components:
 | Component | Description |
@@ -118,6 +118,8 @@ You can also use a Family/Class/Appearance of any type, for example:
 ```Pascal
 TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_primary, BOOTSTRAP_NORMAL);
 ```
+You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
+
 ## Examples ##
 - [Style Button Examples](StyledButton-Examples)
 - [Styled Toolbar Examples](StyledToolbar-Examples)
