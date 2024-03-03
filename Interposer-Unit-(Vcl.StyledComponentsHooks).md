@@ -26,7 +26,13 @@ and add those lines after Application.MainFormOnTaskbar := True;
 ```
 Then add Vcl.StyledComponentsHooks in any uses sections of every forms of the projects.
 
-Build and run the project: you can see the new styled buttons replacing the default Buttons, Speedbutton, BitBtns
+Build and run the project: you can see the new styled buttons replacing the default Buttons, Speedbutton, BitBtns.
+
+The Main form with Styled Buttons:
+![CRM_Demo_Main.jpg](./Images/CRM_Demo_Main.jpg)
+
+The Lead form with Styled Buttons:
+![CRM_Demo_Lead.jpg](./Images/CRM_Demo_Lead.jpg)
 
 
 
