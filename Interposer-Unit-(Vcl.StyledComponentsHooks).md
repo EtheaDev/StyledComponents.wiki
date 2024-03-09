@@ -17,12 +17,16 @@ In this example you can see how to change the buttons inside CRM Demo provided b
 ```Delphi
   Vcl.StyledButton,
   Vcl.ButtonStylesAttributes,
+  Vcl.StyledDbNavigator,
 ```
 and add those lines after Application.MainFormOnTaskbar := True;
+
 ```Delphi
   //Examples to define a default Rendering Style for Styled Buttons
   TStyledButton.RegisterDefaultRenderingStyle(btRounded);
   TStyledGraphicButton.RegisterDefaultRenderingStyle(btRounded);
+  //Examples to define a default Rendering Style for Navigators
+  TCustomStyledDBNavigator.RegisterDefaultRenderingStyle(btRounded);
 ```
 Then add Vcl.StyledComponentsHooks in any uses sections of every forms of the projects.
 
