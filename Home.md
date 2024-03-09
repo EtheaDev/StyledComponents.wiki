@@ -1,4 +1,4 @@
-### Actual official version: 3.3.1
+### Actual official version: 3.3.2
 
 ## List of available Components:
 | Component | Description |
@@ -7,8 +7,11 @@
 | ![OK_BUTTON_128.png](./Images/OK_BUTTON_128.png) | **TStyledButton** is classic "button control" with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color) with support of ImageList, Action and full configuration of five states: Normal, Pressed, Selected, Hot and Disabled, plus Focus and TabStop support. You can easily replace all of your TButton components.|
 | ![TOOL_BAR_128.png](./Images/TOOL_BAR_128.png) | **TStyledToolbar** is a Toolbar that uses StyledToolButton, with full customizable of every button style and full control over the size of the buttons, also when Captions are visible. The width and height of the StyledToolButtons inside, do not depends on Caption size, as in classic TToolBar.|
 | ![StyledDbNavigator_128.png](./Images/StyledDbNavigator_128.png) | **TStyledDbNavigator** is a special "DbNavigator" component, with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color), plus Button captions and better "move" icons in vertical mode. |
+| ![StyledBindNavigator_128.png](./Images/StyledBindNavigator_128.png) | **TStyledBindNavigator** is a special "BindNavigator" component, with Styles (eg. Classic, Bootstrap, Angular, Basic-Color, SVG-Color), plus Button captions and better "move" icons in vertical mode. |
 | ![StyledTaskDialog_128.png](./Images/StyledTaskDialog_128.png) | **TStyledTaskDialog** is a special "TaskDialog" component (to replace MessageDlg and TaskDlg) with custom Button Captions and Icons. Using a special Form you can show a full customizable Dialog. Using Skia4Delpghi you can show animated dialogs!|
+
 ---
+
 For "backward compatibily", you can also use those components.
 
 | Component | Description |
@@ -20,12 +23,16 @@ Those components uses some properties to Draw Icon and Caption in a different wa
 - A _Glyph_ and _NumGlyphs_ for the Icon of the button (not reccomended, because doesn't scale)
 - The position of the caption, using _ButtonLayout_ instead and _Margin_ (instead of _ImageAlignment_ and _ImageMargins_)
 - The space between the Icon and the Caption, defined by _spacing_.
+
 ---
+
 ## New _TStyledAnimatedButton_ Component (beta):
 | Component | Description |
 | - | - |
 | ![OK_ANIMATED_BUTTON_128.png](./Images/OK_ANIMATED_BUTTON_128.png) | **TStyledAnimatedButton** is Styled Button with with "animated icon" using a Skia TSkAnimatedImage component inside. You can select the events that starts the animation, like: _AnimateOnMouseOver_, _AnimateOnClick_, _AnimateAlways_, _AnimateOnFocus_. |
+
 ---
+
 ## Installation ##
 
 ### Installation of Packages for Delphi/VCL (from XE6 to Delphi 12) ###
@@ -72,30 +79,6 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 - **Basic-Color**: a collection of styles based to Delphi "normal" and "System" [Color collection](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Color_Constants)
 - **SVG-Color**: a collection of styles based to Delphi "AlphaColors" [Color collection](https://johndecember.com/html/spec/colorsvghex.html)
 
-***New Rounded Button Style***
-
-NOTICE: from Version 3.2 the new **StyleDrawType: btRoundRect** (the new default) has been added.
-
-The "old default" btRounded is now used to show "full-rounded" button (as in new Chrome Refresh 2023 UI), but is not the default.
-
-_Before 3.2 version_
-
-StyleDrawType<br>`btRounded (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btEllipse`|
-| :-- | :-- | :-- |
-|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
-
-_From 3.2 version_
-
-StyleDrawType<br>`btRoundRect (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btRounded`|StyleDrawType<br>`btEllipse`|
-| :-- | :-- | :-- | :-- |
-|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
-
-_Be careful with your existing dfm and code files: if you have stored StyleDrawType = btRounded you must change it with btRoundRect, or remove it, because is the default value._
-
-_In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL-Styled" Style Demo_
-
-![RoundedButtons.jpg](./Images/RoundedButtons.jpg)
----
 ***Control the default rendering styles for any Styled Buttons, Toolbars and DbNavigator***
 
 It's possible to redefine at global application level the default Drawing styles for any Components, adding some line in your project file. For Example:
@@ -120,6 +103,30 @@ TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_p
 ```
 You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
 
+***New Rounded Button Style***
+
+NOTICE: from Version 3.2 the new **StyleDrawType: btRoundRect** (the new default) has been added.
+
+The "old default" btRounded is now used to show "full-rounded" button (as in new Chrome Refresh 2023 UI), but is not the default.
+
+_Before 3.2 version_
+
+StyleDrawType<br>`btRounded (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btEllipse`|
+| :-- | :-- | :-- |
+|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![btRect](./Images/Classic_Normal_Windows_btRect.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
+
+_From 3.2 version_
+
+StyleDrawType<br>`btRoundRect (default)`|StyleDrawType<br>`btRect`|StyleDrawType<br>`btRounded`|StyleDrawType<br>`btEllipse`|
+| :-- | :-- | :-- | :-- |
+|![RoundRect](./Images/Classic_Normal_Windows_btRoundRect.png)|![Classic_Normal_Windows_btRect](./Images/Classic_Normal_Windows_btRect.png)|![Rounded](./Images/Classic_Normal_Windows_btRounded.png)|![Ellipse](./Images/Classic_Normal_Windows_btEllipse.png)|
+
+_Be careful with your existing dfm and code files: if you have stored StyleDrawType = btRounded you must change it with btRoundRect, or remove it, because is the default value._
+
+_In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL-Styled" Style Demo_
+
+![RoundedButtons.jpg](./Images/RoundedButtons.jpg)
+---
 ## Examples ##
 - [Style Button Examples](StyledButton-Examples)
 - [Styled Toolbar Examples](StyledToolbar-Examples)
