@@ -109,6 +109,8 @@ NOTICE: from version 3.3.3 the new **NotificationBadge** property was added to a
 
 ![NotificationBadge](./Images/NotificationBadge.jpg)
 
+Read [Notification Badge guide](Notification-Badge-guide) to explorer how it works...
+
 ***New Rounded Button Style***
 
 NOTICE: from Version 3.2 the new **StyleDrawType: btRoundRect** (the new default) has been added.
