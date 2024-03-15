@@ -34,6 +34,8 @@ Color and FontColor as used to paint the Badge and his text. Notice that the Fon
 
 ### Details of TNotificationBadgePosition and TNotificationBadgeSize:
 
+You can position then Badge in any "angle" of the button.
+
 ```Delphi
 Type
   TNotificationBadgePosition = (nbpTopRight, nbpTopLeft, nbpBottomRight, nbpBottomLeft);
