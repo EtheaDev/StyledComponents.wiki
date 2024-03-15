@@ -1,4 +1,4 @@
-### Actual official version: 3.3.2
+### Actual official version: 3.3.3
 
 ## List of available Components:
 | Component | Description |
@@ -102,6 +102,12 @@ You can also use a Family/Class/Appearance of any type, for example:
 TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_primary, BOOTSTRAP_NORMAL);
 ```
 You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
+
+***New Notification Badge for buttons***
+
+NOTICE: from version 3.3.3 the new **NotificationBadge** property was added to all of the Styled Buttons.
+
+![NotificationBadge](./Images/NotificationBadge.jpg)
 
 ***New Rounded Button Style***
 
