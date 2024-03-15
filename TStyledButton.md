@@ -14,8 +14,6 @@ The Button Styles defined are not affected by VCLStyles and are also visibile on
 
 using only three elements you can setup your Button in a very simple way:
 
-**Component editor for TStyledGraphicButton and StyledButton:**
-
 - **StyleFamily**: the main attribute for Styled Button
 - **StyleClass**: a collection of predefined button style
 - **Style Appearance**: eg.Normal or Outline
@@ -29,6 +27,8 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 - **Angular-Dark**: a collection of styles similar to [Angular buttons](https://material.angular.io/components/button/overview)
 - **Basic-Color**: a collection of styles based to Delphi "normal" and "System" [Color collection](https://docwiki.embarcadero.com/RADStudio/Alexandria/en/Color_Constants)
 - **SVG-Color**: a collection of styles based to Delphi "AlphaColors" [Color collection](https://johndecember.com/html/spec/colorsvghex.html)
+
+### Component editor for TStyledGraphicButton and StyledButton
 
 *In this picture the Component Editor to select "Boostrap" styles: Style Appearance are Normal and Outline*
 
@@ -46,7 +46,7 @@ To simplify use of the Styled Buttons, there is a useful "Component Editor" to s
 
 ![StyledButtonComponentEditorSVG.jpg](./Images/StyledButtonComponentEditorSVG.jpg)
 
-**Look at the Demo Folder:**
+### Look at the Demo Folder:
 
 **Demos\Delphi10_3+\StyledButtonsDemo**
 
