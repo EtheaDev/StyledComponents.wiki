@@ -24,6 +24,30 @@ In this picture you can see different Badges:
 
 ![NotificationBadge](./Images/NotificationBadge.jpg)
 
+The Badges in this example are defined with those properties:
+
+```Delphi
+        object btn_IconHome: TStyledButton
+          ....
+          NotificationBadge.Color = clFuchsia
+          NotificationBadge.NotificationCount = 100
+        end
+        object btn_IconDots: TStyledButton
+          ....
+          NotificationBadge.CustomText = '!'
+        end
+        object btn_IconMenu: TStyledButton
+          ....
+          NotificationBadge.NotificationCount = 5
+          NotificationBadge.Size = nbsSmallDot
+        end
+        object btn_trash: TStyledButton
+          ....
+          NotificationBadge.Color = clTeal
+          NotificationBadge.NotificationCount = 5
+        end
+```
+
 Color and FontColor as used to paint the Badge and his text. Notice that the Font Size used is the same Font Size of the Button.
 
 ### Events of NotificationBadge:
