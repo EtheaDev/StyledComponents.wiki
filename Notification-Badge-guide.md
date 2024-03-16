@@ -26,6 +26,8 @@ In this picture you can see different Badges:
 
 Color and FontColor as used to paint the Badge and his text. Notice that the Font Size used is the same Font Size of the Button.
 
+### Events of NotificationBadge:
+
 When a value is assigned to NotificationCount or CustomText the event-handler "NotificationBadge.OnContentChange" of the button is called.
 
 ### Details of TNotificationBadgePosition and TNotificationBadgeSize:
