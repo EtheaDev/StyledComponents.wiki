@@ -24,7 +24,7 @@ In this picture you can see different Badges:
 
 ![NotificationBadge](./Images/NotificationBadge.jpg)
 
-The Badges in this example are defined with those properties:
+The Badges in this example are defined (in .dfm) with those properties:
 
 ```Delphi
         object btn_IconDots: TStyledButton
