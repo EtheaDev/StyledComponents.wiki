@@ -27,14 +27,14 @@ In this picture you can see different Badges:
 The Badges in this example are defined with those properties:
 
 ```Delphi
+        object btn_IconDots: TStyledButton
+          ....
+          NotificationBadge.CustomText = '!'
+        end
         object btn_IconHome: TStyledButton
           ....
           NotificationBadge.Color = clFuchsia
           NotificationBadge.NotificationCount = 100
-        end
-        object btn_IconDots: TStyledButton
-          ....
-          NotificationBadge.CustomText = '!'
         end
         object btn_IconMenu: TStyledButton
           ....
