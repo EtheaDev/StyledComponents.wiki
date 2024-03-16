@@ -2,9 +2,9 @@
 
 Badges show notifications, counts, or status information on navigation items and icons.
 
-For any StyledButtons there is a "sub-component property" called "NotificationBadge".
+For any StyledButtons there is a "sub-component property" called **NotificationBadge**.
 
-### Properties:
+### Properties of NotificationBadge:
 
 - **NotificationCount** (Integer): by default is 0: badge is not visible
 - **MaxNotifications** (Word): by default is 99
