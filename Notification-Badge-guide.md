@@ -56,6 +56,7 @@ The Badges in this example are defined (in .dfm) with those properties:
           ....
         end
 ```
+Notice that Home Icon shows 99+ because the MaxNotifications default value is 99, and value of 100 in NotificationBadge.NotificationCount is greather than this value: if you want to show 100 you must change also MaxNotifications to a grather value (eg. 999) to show 999+.
 
 Color and FontColor as used to paint the Badge and his text. Notice that the Font Size used is the same Font Size of the Button.
 
