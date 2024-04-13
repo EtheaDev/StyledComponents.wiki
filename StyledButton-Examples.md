@@ -8,6 +8,21 @@ A simple demo to show the use of Buttons in many different ways...
 
 ![StyledButtonDemoBootstrap.jpg](./Images/StyledButtonDemoBootstrap.jpg)
 
+In the demo you can test many different ways to obtain Styled Button, Icon, FAB...
+
+![StyledButtonDemoAngular.jpg](./Images/StyledButtonDemoAngular.jpg)
+
+**Demos\StyledButtonsDemo\Delphi11+\StyledButtonInControlList**
+
+A simple demo to show how to use StyledGraphicButton into a ControlList (only for D11+)
+
+![StyledButtonInControlListDemo.jpg](./Images/StyledButtonInControlListDemo.jpg)
+
+**Demos\StyledButtonsDemo\Delphi10_4+\StyledButtonsVCLStyled.dpr**
+
+A simple demo to show how StyledButton with "Classic" Family is compatible with VCL Styles (only for D10.4+)
+
+![StyledButtonsVCLStyled.jpg](./Images/StyledButtonsVCLStyled.jpg)
 
 Explore a variety of buttons with different styles and types showcased on this page, using attributes:
 *StyleFamily*, *StyleClass*, *StyleAppearance*, *StyleDrawTipe*.
