@@ -1,5 +1,14 @@
 ﻿# Styled Buttons Examples
 
+In the Folder Demos\StyledButtonsDemo you can see many examples of use of TStyledButton and TStyledGraphicButtons.
+
+**Demos\StyledButtonsDemo\DelphiNNN\StyledButtonsDemo.dpr**
+
+A simple demo to show the use of Buttons in many different ways...
+
+![StyledButtonDemoBootstrap.jpg](./Images/StyledButtonDemoBootstrap.jpg)
+
+
 Explore a variety of buttons with different styles and types showcased on this page, using attributes:
 *StyleFamily*, *StyleClass*, *StyleAppearance*, *StyleDrawTipe*.
 
