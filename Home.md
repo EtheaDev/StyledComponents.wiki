@@ -1,4 +1,4 @@
-### Actual official version: 3.4.4
+### Actual official version: 3.4.5
 
 ## List of available Components:
 | Component | Description |
