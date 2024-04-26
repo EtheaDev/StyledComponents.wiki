@@ -1,4 +1,8 @@
-### Actual official version: 3.4.5
+# Delphi VCL StyledComponents [![License](https://img.shields.io/badge/License-Apache%202.0-yellowgreen.svg)](https://opensource.org/licenses/Apache-2.0)
+
+## Components similar to Delphi VCL Buttons, Toolbar, DbNavigator, BindNavigator, ButtonGroup and CategoryButtons with Custom Graphic Styles, and an advanced, full-customizable TaskDialog, also with animations!
+
+### Actual official version: 3.5.0
 
 ## List of available Components:
 | Component | Description |
@@ -105,6 +109,12 @@ TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_p
 ```
 You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
 
+***New RoundedCorners options***
+
+NOTICE: from version 3.5.0 the new **RoundedCorners** property was added to all of the Styled Buttons, to enable/disable Rounding drawing, as showed in this example:
+
+![RoundedCorners](./Images/StyledRoundedCornersExamples.jpg)
+
 ***New Notification Badge for buttons***
 
 NOTICE: from version 3.3.3 the new **NotificationBadge** property was added to all of the Styled Buttons.
@@ -143,6 +153,7 @@ _In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL
 - [Styled DbNavigator Examples](StyledDbNavigator-Examples)
 - [Styled TaskDialog Examples](StyledTaskDialog-Examples)
 - [Styled Animated Buttons Examples](StyledAnimatedButtons-Examples)
+- [StyledRounded Corners Demo](StyledRoundedCornersDemo)
 
 ## License
 
