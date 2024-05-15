@@ -20,6 +20,8 @@ With **StyledComponents** you can overcome these limits in a simple way. You can
 - Adapt to the colors of the VCL styles, keeping the shape of the button consistent
 - The appearance is identical in “Windows” mode or by applying VCL styles to the application
 
+Last, but not least, with **StyledTaskDialog** you can control appearance of your Message Dialogs in any aspect. Using Skia4Delphi you can also add animated Icons to your messages.
+
 …all available from the Delphi XE6 version (which allows the use of GDI+, used for button drawing).
 
 ## The most important properties
@@ -190,6 +192,8 @@ _In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL
 - [Styled TaskDialog Examples](StyledTaskDialog-Examples)
 - [Styled Animated Buttons Examples](StyledAnimatedButtons-Examples)
 - [StyledRounded Corners Demo](StyledRoundedCornersDemo)
+## Tutorial ##
+- [How to Build your custom Style](HowtoBuildYourCustomStyle)
 
 ## License
 
