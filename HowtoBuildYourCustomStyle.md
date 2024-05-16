@@ -59,14 +59,14 @@ First you need to give your style family a name (StyleFamily) and establish how 
 ``` Delphi
 LMyButton := TStyledButton.CreateStyled(Self, BTN_FAMILY, BTN_GREEN, BTN_NORMAL);
 ```
-These constants must then be initialized by creating global unit variables in the implementation section, generally ButtonClasses and ButtonAppearances are always used:
+These constants must then be initialized by creating global unit variables in the **implementation** section, generally ButtonClasses and ButtonAppearances are always used:
 ``` Delphi
 implementation
 var
   ButtonClasses: TButtonClasses;
   ButtonAppearances: TButtonAppearances;
 ```
-and initialized appropriately in the Initialization section of the unit:
+and initialized appropriately in the **Initialization** section of the unit:
 ``` Delphi
 initialization
   SetLength(ButtonClasses, 4);
@@ -79,7 +79,7 @@ initialization
   ButtonAppearances[1] := BTN_OUTLINE;
   RegisterButtonFamily(TSemaphoreButtonStyles.Create);
 ```
-Then it is necessary to define a class that derives from TInterfacedObject and which implements an IStyledButtonAttributes interface...
+Then it is necessary to define a class that derives from TInterfacedObject and which implements an **IStyledButtonAttributes ** interface...
 ``` Delphi
   TSemaphoreButtonStyles = class(TInterfacedObject, IStyledButtonAttributes)
   private
@@ -106,8 +106,113 @@ procedure UpdateAttributes
     function GetButtonAppearances
     procedure GetStyleByModalResult
 ```
+Some of these methods are very simple, because they provide the name of the family and the arrays of the ButtonAppearances and ButtonClasses, as in the example unit:
+``` Delphi
+function TSemaphoreButtonStyles.ButtonFamilyName: string;
+begin
+  Result := BTN_FAMILY;
+end;
 
+function TSemaphoreButtonStyles.GetButtonAppearances: TButtonAppearances;
+begin
+  Result := ButtonAppearances;
+end;
 
+function TSemaphoreButtonStyles.GetButtonClasses: TButtonClasses;
+begin
+  Result := ButtonClasses;
+end;
+```
+The **GetStyleByModalResult** method is used to define the default style of a button when the ModalResult is set to it or when your button family is used within a StyledTaskDialog.
+``` Delphi
+procedure TSemaphoreButtonStyles.GetStyleByModalResult(
+  const AModalResult: System.UITypes.TModalResult;
+  var AStyleClass: TStyledButtonClass;
+  var AStyleAppearance: TStyledButtonAppearance);
+begin
+  case AModalResult of
+    mrNone: begin AStyleClass := BTN_OFF; AStyleAppearance := BTN_NORMAL; end;
+    mrYes: begin AStyleClass := BTN_GREEN; AStyleAppearance := BTN_NORMAL; end;
+    mrNo: begin AStyleClass := BTN_RED; AStyleAppearance := BTN_NORMAL; end;
+    mrOk: begin AStyleClass := BTN_GREEN; AStyleAppearance := BTN_NORMAL; end;
+    mrCancel: begin AStyleClass := BTN_RED; AStyleAppearance := BTN_NORMAL; end;
+    mrAbort: begin AStyleClass := BTN_RED; AStyleAppearance := BTN_NORMAL; end;
+    mrRetry: begin AStyleClass := BTN_YELLOW; AStyleAppearance := BTN_NORMAL; end;
+    mrIgnore: begin AStyleClass := BTN_GREEN; AStyleAppearance := BTN_NORMAL; end;
+    mrAll: begin AStyleClass := BTN_GREEN; AStyleAppearance := BTN_OUTLINE; end;
+    mrNoToAll: begin AStyleClass := BTN_RED; AStyleAppearance := BTN_OUTLINE; end;
+    mrYesToAll: begin AStyleClass := BTN_GREEN; AStyleAppearance := BTN_OUTLINE; end;
+    mrClose: begin AStyleClass := BTN_OFF; AStyleAppearance := BTN_NORMAL; end;
+    mrTryAgain: begin AStyleClass := BTN_GREEN; AStyleAppearance := BTN_NORMAL; end;
+    mrContinue: begin AStyleClass := BTN_YELLOW; AStyleAppearance := BTN_NORMAL; end;
+    mrHelp: begin AStyleClass := BTN_OFF; AStyleAppearance := BTN_NORMAL; end;
+  end;
+end;
+```
+Normally, a style that represents it is associated with a ModalResult, but it is also possible to establish that the same type of button must always be used for any ModalResult. In this case, as a rule, su uses the default style.
+``` Delphi
+procedure TSemaphoreButtonStyles.GetStyleByModalResult(
+  const AModalResult: System.UITypes.TModalResult;
+  var AStyleClass: TStyledButtonClass;
+  var AStyleAppearance: TStyledButtonAppearance);
+begin
+  AStyleClass := BTN_OFF;
+  AStyleAppearance := BTN_NORMAL;
+end;
+```
+The most complex implementation concerns the **UpdateAttributes** method which provides the usual three values ​​as input (Family/Class/Appearance) and requires as output the graphic attributes of the 5 possible states of a button of the TStyledButtonAttributes type.
+
+Normally we proceed by difference, that is, first we define the graphic attributes of the "normal" state by defining the **ButtonColor**, **FontStyle** and **FontColor**, **DrawType**, **BorderWidth**, **ButtonDrawStyle** and **BorderDrawStyle** attributes, as in this example where we see that the color of the traffic light is used for the button color for the **“Normal”** shape while it is used only for the border and the font for the **“Outline”** shape, etc…
+``` Delphi
+  //Define AButtonColor and AFontColor for standard State button
+  if SameText(AClass, BTN_GREEN) then
+  begin
+    LButtonColor := clGreen;
+    LFontColor := clWhite;
+  end
+  else if SameText(AClass, BTN_YELLOW) then
+  begin
+    LButtonColor := clYellow;
+    LFontColor := clBlack;
+  end
+  else if SameText(AClass, BTN_RED) then
+  begin
+    LButtonColor := clRed;
+    LFontColor := clWhite;
+  end
+  else// BTN_OFF (default)
+  begin
+    LButtonColor := clSilver;
+    LFontColor := clGray;
+  end;
+  //Define outline attribute
+  LOutLine := SameText(AAppearance, BTN_OUTLINE);
+
+  //Default Style Attributes for Semaphore Buttons
+  ANormalStyle.DrawType := btRounded;
+  ANormalStyle.BorderWidth := BTN_BORDER_WIDTH;
+
+  //Style for Normal Style of Semaphore Button
+  if LOutLine then
+  begin
+    //Outline Appearance: Border and FontColor same as Button Color and Bold Font
+    ANormalStyle.ButtonDrawStyle := btnClear;
+    ANormalStyle.BorderDrawStyle := brdSolid;
+  ANormalStyle.FontStyle := [fsBold];
+    ANormalStyle.FontColor := LButtonColor;
+    ANormalStyle.BorderColor := LightenColor(LButtonColor, 50);
+  end
+  else
+  begin
+    //Normal Appearance: Border and FontColor same as Button Color and Normal Font
+    ANormalStyle.ButtonDrawStyle := btnSolid;
+    ANormalStyle.BorderDrawStyle := brdClear;
+    ANormalStyle.FontStyle := [];
+    ANormalStyle.FontColor := LFontColor;
+    ANormalStyle.ButtonColor := LButtonColor;
+    ANormalStyle.BorderColor := LButtonColor;
+  end;
+```
 
 
 
