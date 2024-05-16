@@ -305,8 +305,10 @@ And in the same way, the new family will be available in the property editor of 
 
 ![Component_Editor](./Images/PropertyStyleClassCustom.jpg)
 
-Ulteriori informazioni di personalizzazione
-Il modo migliore per imparare come personalizzare una propria famiglia di stili è osservare come sono state implementate le famiglie già disponibili, nelle units:
+## Additional customization information
+
+The best way to learn how to customize your own style family is to look at how the already available families have been implemented in the units:
+
 ``` Delphi
 Vcl.StandardButtonStyles.pas, 
 Vcl.BootstrapButtonStyles.pas, 
