@@ -213,6 +213,103 @@ Normally we proceed by difference, that is, first we define the graphic attribut
     ANormalStyle.BorderColor := LButtonColor;
   end;
 ```
+Then you “clone” the normal style on the other styles:
+``` Delphi
+  CloneButtonStyle(ANormalStyle, APressedStyle);
+  CloneButtonStyle(ANormalStyle, ASelectedStyle);
+  CloneButtonStyle(ANormalStyle, AHotStyle);
+  CloneButtonStyle(ANormalStyle, ADisabledStyle);
+```
+Finally, those graphic elements that we want to change based on the state of the button are changed, for example in the case in which an "outline" button is pressed, it takes on the color of the button and becomes "solid", the color of the border is made more light, the border becomes thicker and the font color becomes like that of the “normal” button…
+``` Delphi
+  if LOutline then
+  begin
+    //Button Down: Face Color as Button Color and more Border
+    with APressedStyle do
+    begin
+      ButtonDrawStyle  := btnSolid;
+      ButtonColor := LButtonColor;
+      BorderColor := LightenColor(LButtonColor, 50);
+      BorderDrawStyle := brdSolid;
+      BorderWidth := BTN_BORDER_WIDTH+2;
+      FontColor   := LFontColor;
+    end;
+  end;
+```
+In this way it is possible to create any specific style based on the state of the button to obtain the most disparate effects, such as changing the border if a button is pressed, or coloring it darker if we hover over it, etc...
+There are some convenient ready-made functions for making a color lighter or darker by a percentage, such as:
+``` Delphi
+function DarkenColor(Color:TColor; Percent:Integer):TColor;
+function LightenColor(Color:TColor; Percent:Integer):TColor;
+```
+Or a function that transforms an html color because you want to use the "Web" style html color of the color family:
+``` Delphi
+function HtmlToColor(Color: string): TColor;
+```
+Or one works to transform a color into grid scale (often useful for defining the color of the button in the "Disabled" state):
+``` Delphi
+function ColortoGrayscale(AColor : TColor): TColor;
+```
+Finally, a function to know if a color is light, to decide whether to apply a darker or lighter transformation:
+``` Delphi
+function ColorIsLight(Color: TColor): Boolean;
+```
+## Add your own style family in the IDE
+To make your style family available to all StyledComponents already in the Delphi IDE, simply add the unit to the run-time package.
+To. Example in the file:
 
+_{InstallDir}\packages\D12\StyledComponents.dpk_
 
+add in the “contains” section:
 
+``` Delphi
+Vcl.TemplateButtonStyles in '..\..\source\Vcl.TemplateButtonStyles.pas';
+```
+e ricompilare il package run-time.
+
+## Register your Style family in the IDE
+
+To make your style family available to all StyledComponents components, you need to change the "design-time" package.
+
+for example open the file:
+
+_{InstallDir}\packages\D12\dclStyledComponents.dpk_
+
+and open the unit: 
+
+_{InstallDir}\packages\Vcl.StyledComponentsRegister.pas_
+
+and add your unit in the uses inside implementation:
+
+e aggiungere la propria unit nelle uses dentro implementation:
+``` Delphi
+implementation
+uses
+  Vcl.StandardButtonStyles
+  , Vcl.BootstrapButtonStyles
+  , Vcl.AngularButtonStyles
+  , Vcl.TemplateButtonStyles
+  , ...
+```
+Then recompile/install the design-time package in the IDE.
+
+Automatically, the component editor will provide an additional page with its own "family" and the possibility of selecting the styles provided in it:
+
+![Component_Editor](./Images/CustomComponentEditor.jpg)
+
+And in the same way, the new family will be available in the property editor of any StyledComponent:
+
+![Component_Editor](./Images/PropertyFamilyCustom.jpg)
+ 
+… and consequently, by opening StyleAppearance and StyleClass only the options of your customized family will appear:
+
+![Component_Editor](./Images/PropertyStyleClassCustom.jpg)
+
+Ulteriori informazioni di personalizzazione
+Il modo migliore per imparare come personalizzare una propria famiglia di stili è osservare come sono state implementate le famiglie già disponibili, nelle units:
+``` Delphi
+Vcl.StandardButtonStyles.pas, 
+Vcl.BootstrapButtonStyles.pas, 
+Vcl.TemplateButtonStyles.pas, 
+Vcl.AngularButtonStyles.pas
+```
