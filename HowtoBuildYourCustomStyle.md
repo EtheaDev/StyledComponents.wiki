@@ -310,8 +310,10 @@ And in the same way, the new family will be available in the property editor of 
 The best way to learn how to customize your own style family is to look at how the already available families have been implemented in the units:
 
 ``` Delphi
-Vcl.StandardButtonStyles.pas, 
-Vcl.BootstrapButtonStyles.pas, 
-Vcl.TemplateButtonStyles.pas, 
+Vcl.StandardButtonStyles.pas 
+Vcl.BootstrapButtonStyles.pas 
+Vcl.TemplateButtonStyles.pas 
 Vcl.AngularButtonStyles.pas
 ```
+
+Good job with StyledComponents.
