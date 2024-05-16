@@ -91,12 +91,6 @@ Those components uses some properties to Draw Icon and Caption in a different wa
 | - | - |
 | ![OK_ANIMATED_BUTTON_128.png](./Images/OK_ANIMATED_BUTTON_128.png) | **TStyledAnimatedButton** is Styled Button with with "animated icon" using a Skia TSkAnimatedImage component inside. You can select the events that starts the animation, like: _AnimateOnMouseOver_, _AnimateOnClick_, _AnimateAlways_, _AnimateOnFocus_. |
 
----
-
-NOTICE: from version 3.5.3 there is a new unit "Vcl.TemplateButtonStyles.pas" you can use to create your own Family of Button Styles, [as explained here](HowtoBuildYourCustomStyle)
-
----
-
 ## Installation ##
 
 ### Installation of Packages for Delphi/VCL (from XE6 to Delphi 12) ###
@@ -166,6 +160,10 @@ You can also use a Family/Class/Appearance of any type, for example:
 TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_primary, BOOTSTRAP_NORMAL);
 ```
 You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
+
+***New Template unit to create your custom Family Styles***
+
+NOTICE: from version 3.5.3 there is a new unit "Vcl.TemplateButtonStyles.pas" you can use to create your own Family of Button Styles, [as explained here](HowtoBuildYourCustomStyle)
 
 ***New RoundedCorners options***
 
