@@ -213,14 +213,16 @@ Normally we proceed by difference, that is, first we define the graphic attribut
     ANormalStyle.BorderColor := LButtonColor;
   end;
 ```
-Then you “clone” the normal style on the other styles:
+Then you must “clone” the normal style on the other styles:
 ``` Delphi
   CloneButtonStyle(ANormalStyle, APressedStyle);
   CloneButtonStyle(ANormalStyle, ASelectedStyle);
   CloneButtonStyle(ANormalStyle, AHotStyle);
   CloneButtonStyle(ANormalStyle, ADisabledStyle);
 ```
-Finally, those graphic elements that we want to change based on the state of the button are changed, for example in the case in which an "outline" button is pressed, it takes on the color of the button and becomes "solid", the color of the border is made more light, the border becomes thicker and the font color becomes like that of the “normal” button…
+Finally, you must defines the graphic elements that you want to change (like in a cascading stylesheet), based on the normall state of the button. 
+
+For example, when an "outline" button is pressed, it takes the face color of the button and becomes "solid"; the color of the border is made more light; the border becomes thicker and the font color becomes like that of the “normal” button… see the code:
 ``` Delphi
   if LOutline then
   begin
@@ -246,7 +248,7 @@ Or a function that transforms an html color because you want to use the "Web" st
 ``` Delphi
 function HtmlToColor(Color: string): TColor;
 ```
-Or one works to transform a color into grid scale (often useful for defining the color of the button in the "Disabled" state):
+Or one works to transform a color into gray scale (often useful for defining the color of the button in the "Disabled" state):
 ``` Delphi
 function ColortoGrayscale(AColor : TColor): TColor;
 ```
@@ -316,4 +318,4 @@ Vcl.TemplateButtonStyles.pas
 Vcl.AngularButtonStyles.pas
 ```
 
-Good job with StyledComponents.
+Good job and enjoy with your custom Styled Components.
