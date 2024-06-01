@@ -220,7 +220,7 @@ Then you must “clone” the normal style on the other styles:
   CloneButtonStyle(ANormalStyle, AHotStyle);
   CloneButtonStyle(ANormalStyle, ADisabledStyle);
 ```
-Finally, you must defines the graphic elements that you want to change (like in a cascading stylesheet), based on the normall state of the button. 
+Finally, you must defines the graphic elements that you want to change (like in a cascading stylesheet), based on the normal state of the button. 
 
 For example, when an "outline" button is pressed, it takes the face color of the button and becomes "solid"; the color of the border is made more light; the border becomes thicker and the font color becomes like that of the “normal” button… see the code:
 ``` Delphi
@@ -258,7 +258,8 @@ function ColorIsLight(Color: TColor): Boolean;
 ```
 ## Add your own style family in the IDE
 To make your style family available to all StyledComponents already in the Delphi IDE, simply add the unit to the run-time package.
-To. Example in the file:
+
+Open the run-time package file:
 
 _{InstallDir}\packages\D12\StyledComponents.dpk_
 
@@ -267,23 +268,22 @@ add in the “contains” section:
 ``` Delphi
 Vcl.TemplateButtonStyles in '..\..\source\Vcl.TemplateButtonStyles.pas';
 ```
-e ricompilare il package run-time.
+and recompile the run-time package.
 
 ## Register your Style family in the IDE
 
-To make your style family available to all StyledComponents components, you need to change the "design-time" package.
+To make your style family available to all Styled Components, you need to change the "design-time" package.
 
-for example open the file:
+Open the design-time package file:
 
 _{InstallDir}\packages\D12\dclStyledComponents.dpk_
 
-and open the unit: 
+Then open the unit:
 
 _{InstallDir}\packages\Vcl.StyledComponentsRegister.pas_
 
-and add your unit in the uses inside implementation:
+and add your unit name in the uses clause at implementation level:
 
-e aggiungere la propria unit nelle uses dentro implementation:
 ``` Delphi
 implementation
 uses
@@ -293,9 +293,9 @@ uses
   , Vcl.TemplateButtonStyles
   , ...
 ```
-Then recompile/install the design-time package in the IDE.
+Then re-build/install the design-time package in the IDE.
 
-Automatically, the component editor will provide an additional page with its own "family" and the possibility of selecting the styles provided in it:
+Automatically, the component editor will provide an additional page with your custom "family" and the possibility of selecting the styles provided in it:
 
 ![Component_Editor](./Images/CustomComponentEditor.jpg)
 
@@ -309,7 +309,7 @@ And in the same way, the new family will be available in the property editor of 
 
 ## Additional customization information
 
-The best way to learn how to customize your own style family is to look at how the already available families have been implemented in the units:
+The best way to learn how to customize your own style family is to look the code inside the units of the available families already implemented:
 
 ``` Delphi
 Vcl.StandardButtonStyles.pas 
