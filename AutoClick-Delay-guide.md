@@ -22,11 +22,9 @@ or (for older Delphi version then 10.3):
 
 - {StyledComponents}\Demos\StyledButtonsDemo\DelphiOld\AutoClickDemo.dproj
 
-![AutoClickDemo](./Images/AutoClickDemo.jpg)
-
 Also the StyledTaskdialog can use this function to AutoClick and close the Dialog.
 
-![AutoClickTaskDialog](./Images/AutoClickTaskDialog.jpg)
+![AutoClickDemo](./Images/AutoClickDemo.gif)
 
 In the Demo you can see this code, to call two different versions of a Styled TaskDialog with the AutoClick option:
 
