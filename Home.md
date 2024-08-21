@@ -1,4 +1,4 @@
-# Delphi VCL StyledComponents [![License](https://img.shields.io/badge/License-Apache%202.0-yellowgreen.svg)](https://opensource.org/licenses/Apache-2.0)
+﻿# Delphi VCL StyledComponents [![License](https://img.shields.io/badge/License-Apache%202.0-yellowgreen.svg)](https://opensource.org/licenses/Apache-2.0)
 
 ## Components similar to Delphi VCL Buttons, Toolbar, DbNavigator, BindNavigator, ButtonGroup and CategoryButtons with Custom Graphic Styles, and an advanced, full-customizable TaskDialog, also with animations!
 
@@ -189,11 +189,9 @@ Read [Notification Badge guide](Notification-Badge-guide) to explorer how it wor
 
 NOTICE: from version 3.6.3 you can activate the _AutoClick_ flag to invoke the Click event of the StyledButton, after a _AutoClickDelay_ time, as showed in the AutoClick Demo:
 
-![AutoClickDemo](./Images/AutoClickDemo.jpg)
-
 Also the StyledTaskdialog can use this function to AutoClick and close the Dialog.
 
-![AutoClickTaskDialog](./Images/AutoClickTaskDialog.jpg)
+![AutoClickDemo](./Images/AutoClickDemo.gif)
 
 Read [AutoClick/Delay guide](AutoClick-Delay-guide) to explorer how it works...
 
