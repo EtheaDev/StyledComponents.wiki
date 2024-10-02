@@ -2,7 +2,7 @@
 
 ## Components similar to Delphi VCL Buttons, Toolbar, DbNavigator, BindNavigator, ButtonGroup and CategoryButtons with Custom Graphic Styles, and an advanced, full-customizable TaskDialog, also with animations!
 
-### Actual official version: 3.6.5
+### Actual official version: 3.6.6
 
 ---
 ## A brief description
@@ -44,7 +44,11 @@ With three values, you can select predefined ready styles for button color, bord
 - **StyleRoundedCorners**: used for RoundRect and Rounded DrawType
 - **StyleRadius**: used for btRoundRect DrawType
 
-### New properties:
+_In this picture you can see the StyledComponentsDemo application with some examples:_
+
+![StyledComponentsDemo](./Images/StyledComponentsDemo.jpg)
+
+### Special Properties:
 StyledComponents offers more options then standard components, such as:
 
 - Down, AllowUp and GroupIndex to use them in "group"
@@ -163,45 +167,68 @@ You can also use a Family/Class/Appearance of any type, for example:
 ```Pascal
 TStyledButton.RegisterDefaultRenderingStyle(btRoundRect, BOOTSTRAP_FAMILY, btn_primary, BOOTSTRAP_NORMAL);
 ```
-You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
+You can also use [Interposer Unit (Vcl.StyledComponentsHooks.pas)](https://github.com/EtheaDev/StyledComponents/wiki/Interposer-Unit-(Vcl.StyledComponentsHooks)) to easily change all Buttons of your application.
 
-***New Template unit to create your custom Family Styles***
+***Template unit to create your custom Family Styles***
 
-NOTICE: from version 3.5.4 the StyledTaskDialog support is now full compatible with TTaskDialog, adding use of CommandLinks and more... The defalt size of Icons/Animations for Dialogs now is 64x64 pixel (at 96 dpi).
+With the unit "Vcl.TemplateButtonStyles.pas" you can create your own Family of Button Styles, [as explained here](https://github.com/EtheaDev/StyledComponents/wiki/HowtoBuildYourCustomStyle)
 
-NOTICE: from version 3.5.3 there is a new unit "Vcl.TemplateButtonStyles.pas" you can use to create your own Family of Button Styles, [as explained here](https://github.com/EtheaDev/StyledComponents/wiki/HowtoBuildYourCustomStyle)
+---
+---
+*The Component Editor, with selected Family "Boostrap" and StyleRadius 18: Style Appearance can be Normal or Outline*
 
-***New RoundedCorners options***
+![StyledButtonComponentEditorBootstrap.jpg](./Images/StyledButtonComponentEditorBootstrap.jpg)
+---
+*The Component Editor, with selected Family "Angular Light": Style Appearance can be Flat, Raised, Basic, Stroked*
 
-NOTICE: from version 3.5.0 the new **RoundedCorners** property was added to all of the Styled Buttons, to enable/disable Rounding drawing, as showed in this example:
+![StyledButtonComponentEditorAngular.jpg](./Images/StyledButtonComponentEditorAngular.jpg)
+---
+*The Component Editor, with selected Family "Classic": Style Appearance can be Normal or Outline*
+
+![StyledButtonComponentEditor.jpg](./Images/StyledButtonComponentEditor.jpg)
+---
+*The Component Editor, with selected Family "Basic-Colors", and Rounded StyleDrawType: Style Appearance can be Normal and Outline*
+
+![StyledButtonComponentEditorRounded.jpg](./Images/StyledButtonComponentEditorRounded.jpg)
+---
+*The Component Editor, with selected Family "SVG-Color", Style Appearance can be Normal or Outline*
+
+![StyledButtonComponentEditorSVG.jpg](./Images/StyledButtonComponentEditorSVG.jpg)
+---
+**Special Features**
+
+Styled Components has special features compared to classic VCL Controls.
+
+***RoundedCorners options***
+
+You can define **RoundedCorners** property, to enable/disable Rounding drawing, as showed in this example:
 
 ![RoundedCorners](./Images/StyledRoundedCornersExamples.jpg)
 
-***New Notification Badge for buttons***
+***Notification Badge for buttons***
 
-NOTICE: from version 3.3.3 the new **NotificationBadge** property was added to all of the Styled Buttons.
+All styled Buttons can show **NotificationBadge** above them, with custom label/color and shape.
 
 ![NotificationBadge](./Images/NotificationBadge.jpg)
 
-Read [Notification Badge guide](Notification-Badge-guide) to explorer how it works...
+Read [Notification Badge guide](https://github.com/EtheaDev/StyledComponents/wiki/Notification-Badge-guide) to explorer how it works...
 
-***New AutoClick/AutoClickDelay for buttons***
+***AutoClick/AutoClickDelay for buttons***
 
-NOTICE: from version 3.6.3 you can activate the _AutoClick_ flag to invoke the Click event of the StyledButton, after a _AutoClickDelay_ time, as showed in the AutoClick Demo:
+You can activate the _AutoClick_ flag to invoke the Click event of the StyledButton, after a _AutoClickDelay_ time, as showed in the AutoClick Demo:
 
 Also the StyledTaskdialog can use this function to AutoClick and close the Dialog.
 
 ![AutoClickDemo](./Images/AutoClickDemo.gif)
 
-Read [AutoClick/Delay guide](AutoClick-Delay-guide) to explorer how it works...
+Read [AutoClick/Delay guide](https://github.com/EtheaDev/StyledComponents/wiki/AutoClick-Delay-guide) to explorer how it works...
 
-***New Rounded Button Style***
+***Rounded Button Style***
 
-_Be careful with your existing dfm and code files: if you have stored StyleDrawType = btRounded you must change it with btRoundRect, or remove it, because is the default value._
-
-_In this picture the new "full-rounded" Style introduced in 3.2 version, in "VCL-Styled" Style Demo_
+_In this picture an example of "full-rounded" buttons applyed to all "VCL-Styled" buttons: a feature not available in VCL Styled buttons.
 
 ![RoundedButtons.jpg](./Images/RoundedButtons.jpg)
+
 ---
 ## Examples ##
 - [Style Button Examples](StyledButton-Examples)
