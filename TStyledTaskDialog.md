@@ -24,6 +24,8 @@ A simple way to activate button captions is to change StyledComponents.inc file 
 
 ![StyledButtonDemo.jpg](./Images/WarningDialog.jpg)
 
+The StyledTaskDialog is VCL-Styles enabled! You can also hide the system close button or change it's size using the OnDialogShow Event-handler.
+
 *Error Dialog*
 
 ![StyledButtonDemo.jpg](./Images/ErrorDialog.jpg)
